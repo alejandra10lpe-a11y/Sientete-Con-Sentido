@@ -1450,7 +1450,7 @@ Encuentra un espacio donde puedas mirarte sin juicio y construir a tu ritmo una 
 <div class="servicio-card terapia">
 <div class="servicio-top">
 <div class="servicio-icon">🌿</div>
-<div class="badge-descuento">⭐Presencial o En línea</div>
+<div class="badge-descuento">⭐En línea</div>
 </div>
 <div class="servicio-body">
 <h3>Terapia Psicológica</h3>
@@ -1469,7 +1469,7 @@ Encuentra un espacio donde puedas mirarte sin juicio y construir a tu ritmo una 
 <div class="servicio-card terapia">
 <div class="servicio-top">
 <div class="servicio-icon">🌸</div>
-<div class="badge-descuento">💻Online</div>
+<div class="badge-descuento">💻En linea</div>
 </div>
 <div class="servicio-body">
 <h3>Mini-talleres</h3>
